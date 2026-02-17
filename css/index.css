@@ -1,0 +1,256 @@
+/* Reset CSS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    width:  100%;
+    max-width: 100%
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li {
+    font-family: sans-serif;
+}
+
+a { 
+    text-decoration: none;
+    color: inherit;
+}
+
+/* /ResetCSS */
+
+.btn {
+    padding: 16px 32px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Easy 1 */
+
+.hero-banner {
+padding: 48px 0px;
+background-color: #FBFBFB;
+}
+
+.hero-banner__block {
+max-width: 920px;
+display: flex;
+flex-flow: row wrap;
+padding: 16px;
+gap: 48px;
+margin: 0 auto;
+align-items: center;
+}
+
+.hero-banner__image {
+flex:1 1 300px;
+}
+
+.hero-banner__content {
+flex: 1 1 300px;
+display: flex;
+flex-flow: column nowrap;
+gap: 16px;
+
+}
+
+
+/* Easy 2 */
+
+.hero-dos {
+background-color: #FBFBFB;
+padding: 48px 0px;
+}
+
+.hero-dos__block {
+max-width: 920px;
+margin: 0 auto;
+display: flex;
+flex-flow: row wrap;
+padding: 16px;
+gap: 16px;
+align-items: center;
+
+}
+
+.hero-dos__box {
+display: flex;
+flex: 1 1 250px;
+flex-flow: column nowrap;
+background-color: white; 
+padding: 16px 0px;
+gap: 16px;
+
+}
+
+/* Easy 3 */
+
+.hero-tres {
+background-color: #FBFBFB;
+padding: 48px 0px;
+
+}
+
+.hero-tres__block {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 32px;
+    padding: 16px;
+    align-items: start;
+}
+
+
+.hero-tres__blockbox {
+    display: flex;
+    flex-flow: row wrap;
+    flex: 1 1 250px;
+    gap: 16px;
+    padding: 16px 0px;
+}
+
+.hero-tres_box {
+display: flex;
+flex: 1 1 250px;
+flex-flow: column nowrap;
+background-color: white; 
+padding: 16px;
+gap: 16px;
+}
+
+
+/* Easy 4 */
+
+.hero-cuatro {
+background-color: #FBFBFB;
+padding: 48px 0px;
+}
+
+.hero-cuatro__block {
+max-width: 920px;
+margin: 0 auto;
+display: flex;
+flex-flow: column nowrap;
+gap: 32px;
+padding: 16px;
+
+}
+
+.hero-cuatro_h {
+display: flex;
+flex-flow: row wrap;
+justify-content: space-between;
+align-items: center;
+}
+
+.hero-cuatro__f {
+display: flex;
+flex-flow: row wrap;
+justify-content: space-between;
+align-items: center;
+}
+
+.hero-cuatro__blockbox {
+display: flex;
+flex-flow: row wrap;
+gap: 16px;
+padding: 16px 0px;
+}
+
+.hero-cuatro__box {
+display: flex;
+flex: 1 1 300px;
+flex-flow: column nowrap;
+background-color: white; 
+padding: 16px;
+gap: 16px;
+}
+
+/* Medium 1 */
+
+.medio-one {
+background-color: #FBFBFB;
+padding: 48px 0px;
+}
+
+.medio-one__block {
+max-width: 920px;
+margin: 0 auto;
+display: flex;
+flex-flow: column nowrap;
+padding: 16px;
+gap: 48px;
+justify-content: start;
+}
+
+.medio-one__content {
+display: flex;
+flex-flow: column nowrap;
+gap: 16px;
+padding: 16px;
+align-items: start;
+}
+
+.medio-one__text {
+display: flex;
+flex-flow: row wrap;
+gap: 16px;
+}
+
+.medio-one__text p{
+flex: 1 1 300px;
+}
+
+/* Medium 2 */
+
+.medio-dos {
+background-color: #FBFBFB;
+padding: 48px 0px;
+}
+
+.medio-dos__block {
+max-width: 920px;
+margin: 0 auto;
+display: flex;
+flex-flow: column nowrap;
+padding: 16px;
+gap: 48px;
+
+}
+
+.medio-dos__images {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 16px;
+    
+}
+
+.medio-dos__image {
+flex: 1 1 300px;
+}
+
+.medio-dos__content {
+display: flex;
+flex-flow: column nowrap;
+gap: 16px;
+padding: 16px;
+
+}
+
+.medio-dos__text {
+display: flex;
+flex-flow: row wrap;
+gap: 16px;
+align-items: center;
+padding: 16px 0px;
+}
+
+.medio-dos__text p, .medio-dos__text .btn {
+flex: 1 1 300px;
+}
